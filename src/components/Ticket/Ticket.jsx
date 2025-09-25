@@ -2,12 +2,18 @@ import React from "react";
 import calendar from "../../assets/calendar.png";
 import greenDot from '../../assets/green-dot.png'
 import yellowDot from '../../assets/yellow-dot.png'
+import { toast } from "react-toastify";
 
-const Ticket = ({ticket}) => {
+const Ticket = ({ticket, selectedTicket, setSelectedTicket}) => {
     // console.log(ticket)
+    const handleSelected = () => {
+        toast(`${title} Selected`)
+        const newSelected = [...selectedTicket, ticket];
+        setSelectedTicket(newSelected)
+    }
     const {id, title, description, customer, priority, status, createdAt} = ticket;
   return (
-    <div className="bg-white max-w-[500px] shadow-xl p-4">
+    <div className="bg-white max-w-[500px] shadow-xl p-4" onClick={handleSelected}>
       <div className="flex justify-between">
         <h2 className="text-xl font-semibold">{title}</h2>
         <span className={`font-semibold ${status == "Open" ? "text-green-800 bg-green-200" : 
