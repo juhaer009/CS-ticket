@@ -1,0 +1,92 @@
+[
+  {
+    "id": 1001,
+    "title": "Website Bug Fix",
+    "description": "Resolve the issue causing 404 errors on product pages. This bug has been reported by multiple customers and is affecting conversions.",
+    "customer": "Acme Corp",
+    "priority": "High Priority",
+    "status": "Open",
+    "createdAt": "2025-09-20"
+  },
+  {
+    "id": 1002,
+    "title": "Mobile App Update",
+    "description": "Add biometric login support for iOS and Android apps. This feature will improve security and reduce login friction for frequent users.",
+    "customer": "Beta Ltd",
+    "priority": "Medium Priority",
+    "status": "In Progress",
+    "createdAt": "2025-09-18"
+  },
+  {
+    "id": 1003,
+    "title": "Database Optimization",
+    "description": "Improve query performance on analytics dashboard. Current response times exceed acceptable limits during peak usage.",
+    "customer": "Gamma Solutions",
+    "priority": "High Priority",
+    "status": "Open",
+    "createdAt": "2025-09-15"
+  },
+  {
+    "id": 1004,
+    "title": "UI Redesign",
+    "description": "Update the dashboard with a cleaner, modern look. Introduce consistent typography, improved navigation, and accessibility features.",
+    "customer": "Delta Enterprises",
+    "priority": "Low Priority",
+    "status": "In Progress",
+    "createdAt": "2025-09-10"
+  },
+  {
+    "id": 1005,
+    "title": "Security Patch",
+    "description": "Apply the latest security patches to the backend servers. Vulnerabilities were flagged in the recent audit, requiring urgent resolution.",
+    "customer": "Epsilon Inc",
+    "priority": "High Priority",
+    "status": "In Progress",
+    "createdAt": "2025-09-12"
+  },
+  {
+    "id": 1006,
+    "title": "Payment Integration",
+    "description": "Integrate Stripe as an alternative payment provider. This will give customers more flexibility while reducing failed transactions.",
+    "customer": "Zeta Group",
+    "priority": "High Priority",
+    "status": "Open",
+    "createdAt": "2025-09-05"
+  },
+  {
+    "id": 1007,
+    "title": "Customer Feedback Analysis",
+    "description": "Analyze survey results to identify improvement areas. Pay close attention to recurring issues raised by users, such as feature requests and usability concerns.",
+    "customer": "Eta Services",
+    "priority": "Medium Priority",
+    "status": "Open",
+    "createdAt": "2025-09-08"
+  },
+  {
+    "id": 1008,
+    "title": "Onboarding Flow",
+    "description": "Simplify the signup and onboarding process for new users. Current flow is too complex, causing drop-offs before account creation.",
+    "customer": "Theta Systems",
+    "priority": "Medium Priority",
+    "status": "Open",
+    "createdAt": "2025-09-03"
+  },
+  {
+    "id": 1009,
+    "title": "Server Migration",
+    "description": "Migrate legacy servers to cloud infrastructure. This will improve scalability, reduce downtime, and cut long-term hosting costs.",
+    "customer": "Iota Technologies",
+    "priority": "Medium Priority",
+    "status": "In Progress",
+    "createdAt": "2025-09-01"
+  },
+  {
+    "id": 1010,
+    "title": "API Documentation",
+    "description": "Update API docs with new endpoints and examples. Current documentation is outdated and causing confusion among developers.",
+    "customer": "Kappa Innovations",
+    "priority": "Low Priority",
+    "status": "Open",
+    "createdAt": "2025-08-28"
+  }
+]
