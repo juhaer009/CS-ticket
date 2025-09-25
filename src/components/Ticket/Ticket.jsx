@@ -7,7 +7,7 @@ const Ticket = ({ticket}) => {
     // console.log(ticket)
     const {id, title, description, customer, priority, status, createdAt} = ticket;
   return (
-    <div className="bg-white w-[500px] shadow-xl p-4">
+    <div className="bg-white max-w-[500px] shadow-xl p-4">
       <div className="flex justify-between">
         <h2 className="text-xl font-semibold">{title}</h2>
         <span className={`font-semibold ${status == "Open" ? "text-green-800 bg-green-200" : 

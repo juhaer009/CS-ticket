@@ -9,7 +9,7 @@ const Tickets = ({ ticketPromise }) => {
     <div className="flex items-center justify-center">
       <div>
         <h1 className="text-2xl font-bold mb-4">Customer Tickets</h1>
-        <div className="grid grid-cols-2 gap-4">
+        <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
             {
                 tickets.map(ticket => <Ticket key={ticket.id} ticket={ticket}></Ticket> )
             }
