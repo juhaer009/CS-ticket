@@ -6,20 +6,29 @@ import Tickets from "./components/Tickets/Tickets";
 import Footer from "./components/Footer/Footer";
 import TaskStatus from "./components/TaskStatus/TaskStatus";
 import {ToastContainer} from 'react-toastify';
+import ResolvedTask from "./components/ResolvedTask";
 
 const fetchTickets = async () => {
   const res = await fetch("/public/tickets.json");
   return res.json();
 };
 const ticketPromise = fetchTickets();
+
 function App() {
   const [selectedTicket, setSelectedTicket] = useState([]);
+  const[resolvedTicket, setResolvedTicket] = useState([]);
   // console.log(selectedTicket);
+  const resolvedTask = (t)=> {
+    const newResolvedTicket = [...resolvedTicket, t];
+    setResolvedTicket(newResolvedTicket)
+    const deleteInProgress = selectedTicket.filter(tick => tick.id != t.id)
+    setSelectedTicket(deleteInProgress)
+  }
   return (
     <>
       <Navbar></Navbar>
       <div className="bg-[#f5f5f5] p-6">
-        <Banner selectedTicket={selectedTicket}></Banner>
+        <Banner selectedTicket={selectedTicket} resolvedTicket={resolvedTicket}></Banner>
         <div className="flex flex-col md:flex-row justify-center gap-7">
           <Suspense
             fallback={
@@ -34,7 +43,11 @@ function App() {
               ticketPromise={ticketPromise}
             ></Tickets>
           </Suspense>
-          <TaskStatus selectedTicket={selectedTicket}></TaskStatus>
+          <div>
+            <TaskStatus resolvedTask={resolvedTask} selectedTicket={selectedTicket}></TaskStatus>
+            <ResolvedTask resolvedTicket={resolvedTicket}></ResolvedTask>
+          </div>
+          
         </div>
       </div>
       <Footer></Footer>
