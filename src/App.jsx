@@ -17,12 +17,17 @@ const ticketPromise = fetchTickets();
 function App() {
   const [selectedTicket, setSelectedTicket] = useState([]);
   const[resolvedTicket, setResolvedTicket] = useState([]);
+  const [ticket, setTicket] = useState([])
   // console.log(selectedTicket);
   const resolvedTask = (t)=> {
     const newResolvedTicket = [...resolvedTicket, t];
     setResolvedTicket(newResolvedTicket)
     const deleteInProgress = selectedTicket.filter(tick => tick.id != t.id)
+    const tick = ticket.filter(ti => ti.id != t.id)
     setSelectedTicket(deleteInProgress)
+    setTicket(tick)
+    // console.log(newResolvedTicket)
+    // console.log(ticket)
   }
   return (
     <>
@@ -41,6 +46,8 @@ function App() {
               selectedTicket={selectedTicket}
               setSelectedTicket={setSelectedTicket}
               ticketPromise={ticketPromise}
+              ticket={ticket}
+              setTicket={setTicket}
             ></Tickets>
           </Suspense>
           <div>
