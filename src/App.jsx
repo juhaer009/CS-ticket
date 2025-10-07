@@ -9,7 +9,7 @@ import {ToastContainer} from 'react-toastify';
 import ResolvedTask from "./components/ResolvedTask";
 
 const fetchTickets = async () => {
-  const res = await fetch("/public/tickets.json");
+  const res = await fetch("/tickets.json");
   return res.json();
 };
 const ticketPromise = fetchTickets();
